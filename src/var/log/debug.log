@@ -24560,3 +24560,105 @@ Stack trace:
 [2025-12-26T14:29:56.393651+00:00] main.DEBUG: Add of item with id PayPal_Braintree::virtual_terminal was processed [] []
 [2025-12-27T02:18:39.487164+00:00] main.DEBUG: cache_invalidate:  {"method":"POST","url":"http://magentotest.com/admin_08d6de6/admin/dashboard/index/key/6507307ce75c9b5e81684b1a556e6e8e0b0dbca2404d54a0701dba164ad16407/","invalidateInfo":{"tags":["BACKEND_MAINMENU"],"mode":"matchingAnyTag"}} []
 [2025-12-27T02:18:39.560440+00:00] main.DEBUG: cache_invalidate:  {"method":"POST","url":"http://magentotest.com/admin_08d6de6/admin/dashboard/index/key/6507307ce75c9b5e81684b1a556e6e8e0b0dbca2404d54a0701dba164ad16407/","invalidateInfo":{"tags":["PB_EDITOR_CONFIG","CONFIG"],"mode":"matchingTag"}} []
+[2025-12-27T10:30:41.182542+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento cache:flush 2>&1
+Flushed cache types:
+config
+layout
+block_html
+collections
+reflection
+db_ddl
+compiled_config
+eav
+customer_notification
+config_integration
+config_integration_api
+graphql_query_resolver_result
+full_page
+config_webservice
+translate [] []
+[2025-12-27T10:32:55.028817+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento setup:di:compile 2>&1
+Compilation was started.
+%message% 0/9 [>---------------------------]   0% < 1 sec 113.0 MiBProxies code generation... 0/9 [>---------------------------]   0% < 1 sec 113.0 MiB
+Proxies code generation... 1/9 [===>------------------------]  11% 1 sec 117.0 MiB
+Repositories code generation... 1/9 [===>------------------------]  11% 1 sec 117.0 MiB
+Repositories code generation... 2/9 [======>---------------------]  22% 19 secs 242.0 MiB
+Service data attributes generation... 2/9 [======>---------------------]  22% 19 secs 242.0 MiB
+Service data attributes generation... 3/9 [=========>------------------]  33% 19 secs 242.0 MiB
+Application code generator... 3/9 [=========>------------------]  33% 19 secs 242.0 MiB
+Application code generator... 4/9 [============>---------------]  44% 33 secs 266.0 MiB
+Interceptors generation... 4/9 [============>---------------]  44% 33 secs 266.0 MiB
+Interceptors generation... 5/9 [===============>------------]  55% 1 min, 20 secs 306.0 MiB
+Area configuration aggregation... 5/9 [===============>------------]  55% 1 min, 20 secs 306.0 MiB
+Area configuration aggregation... 6/9 [==================>---------]  66% 1 min, 30 secs 418.0 MiB
+Interception cache generation... 6/9 [==================>---------]  66% 1 min, 30 secs 418.0 MiB
+Interception cache generation... 7/9 [=====================>------]  77% 1 min, 40 secs 416.0 MiB
+App action list generation... 7/9 [=====================>------]  77% 1 min, 40 secs 416.0 MiB
+Plugin list generation... 8/9 [========================>---]  88% 1 min, 40 secs 416.0 MiB
+Plugin list generation... 9/9 [============================] 100% 1 min, 46 secs 416.0 MiB
+Generated code and dependency injection configuration successfully. [] []
+[2025-12-27T10:32:58.438927+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento cache:flush 2>&1
+Flushed cache types:
+config
+layout
+block_html
+collections
+reflection
+db_ddl
+compiled_config
+eav
+customer_notification
+config_integration
+config_integration_api
+graphql_query_resolver_result
+full_page
+config_webservice
+translate [] []
+[2025-12-27T10:33:45.192924+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento setup:static-content:deploy -f en_US 2>&1
+
+Deploy using quick strategy
+frontend/Magento/blank/en_US            0/1931              >--------------------------- 0%     < 1 sec
+[1A[2Kfrontend/Magento/blank/en_US            54/1931             >--------------------------- 2%     1 sec
+[1A[2Kfrontend/Magento/blank/en_US            612/1931            ========>------------------- 31%    2 secs
+[1A[2Kfrontend/Magento/blank/en_US            1252/1931           ==================>--------- 64%    3 secs
+[1A[2Kfrontend/Magento/blank/en_US            1847/1931           ==========================>- 95%    4 secs
+[1A[2Kfrontend/Magento/blank/en_US            1849/1931           ==========================>- 95%    5 secs
+[1A[2Kfrontend/Magento/blank/en_US            1850/1931           ==========================>- 95%    10 secs
+[1A[2Kfrontend/Magento/blank/en_US            1852/1931           ==========================>- 95%    11 secs
+[1A[2Kfrontend/Magento/blank/en_US            1853/1931           ==========================>- 95%    12 secs
+[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         54/2508             >--------------------------- 2%     1 sec
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         1032/2508           ===========>---------------- 41%    2 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         1667/2508           ==================>--------- 66%    3 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2333/2508           ==========================>- 93%    5 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2334/2508           ==========================>- 93%    14 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             24/1947             >--------------------------- 1%     1 sec
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             572/1947            ========>------------------- 29%    2 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1531/1947           ======================>----- 78%    3 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1848/1947           ==========================>- 94%    4 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1850/1947           ==========================>- 95%    11 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1852/1947           ==========================>- 95%    13 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1947/1947           ============================ 100%   13 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1947/1947           ============================ 100%   13 secs
+
+Execution time: 44.500084877014 [] []

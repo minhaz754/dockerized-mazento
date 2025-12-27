@@ -1,4 +1,4 @@
-a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"tags";s:116:"69d_CAT_P,69d_BLOCK_HTML,69d_CAT_P_1556,69d_CAT_P_1812,69d_CAT_P_694,69d_CAT_P_158,69d_CAT_P_6,69d_CAT_P_14,69d_MAGE";}
+a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766834388;s:6:"expire";i:1766920788;s:4:"tags";s:116:"69d_CAT_P,69d_BLOCK_HTML,69d_CAT_P_1556,69d_CAT_P_1812,69d_CAT_P_694,69d_CAT_P_158,69d_CAT_P_6,69d_CAT_P_14,69d_MAGE";}
         <div class="block widget block-products-list grid">
                 <div class="block-content">
             <!-- new_products_content_widget_grid-->            <div class="products-grid grid">
@@ -105,7 +105,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="WS12" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/1556/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="1556">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvMTU1Ni8~">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>
@@ -236,7 +236,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="WT09" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/1812/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="1812">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvMTgxMi8~">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>
@@ -350,7 +350,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="MT07" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/694/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="694">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvNjk0Lw~~">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>
@@ -464,7 +464,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="MH07" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/158/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="158">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvMTU4Lw~~">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>
@@ -562,7 +562,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="24-MB02" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/6/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="6">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvNi8~">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>
@@ -660,7 +660,7 @@ a:4:{s:4:"hash";s:0:"";s:5:"mtime";i:1766758670;s:6:"expire";i:1766845070;s:4:"t
                                                                                                                                                                     <form data-role="tocart-form" data-product-sku="24-WB04" action="http://magentotest.com/checkout/cart/add/uenc/aHR0cDovL21hZ2VudG90ZXN0LmNvbS8~/product/14/" method="post">
                                                                                                                                                                                     <input type="hidden" name="product" value="14">
                                                             <input type="hidden" name="uenc" value="aHR0cDovL21hZ2VudG90ZXN0LmNvbS9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjRG92TDIxaFoyVnVkRzkwWlhOMExtTnZiUzh-L3Byb2R1Y3QvMTQv">
-                                                            <input name="form_key" type="hidden" value="YHTljzs61DmxrFoq" />                                                            <button type="submit"
+                                                            <input name="form_key" type="hidden" value="6fPT7kOGAWiU2JcD" />                                                            <button type="submit"
                                                                     title="Add to Cart"
                                                                     class="action tocart primary">
                                                                 <span>Add to Cart</span>

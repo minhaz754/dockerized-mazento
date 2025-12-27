@@ -796,3 +796,165 @@ translate [] []
 [2025-12-26T14:17:57.661673+00:00] main.ERROR: The "/var/www/html/var/tmp/alternative-source-css.lock" file can't be deleted.  [] []
 [2025-12-26T14:17:57.662175+00:00] main.CRITICAL: The "/var/www/html/var/tmp/alternative-source-css.lock" file can't be deleted.  [] []
 [2025-12-26T14:27:21.725901+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-12-27T10:30:41.182542+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento cache:flush 2>&1
+Flushed cache types:
+config
+layout
+block_html
+collections
+reflection
+db_ddl
+compiled_config
+eav
+customer_notification
+config_integration
+config_integration_api
+graphql_query_resolver_result
+full_page
+config_webservice
+translate [] []
+[2025-12-27T10:32:55.028817+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento setup:di:compile 2>&1
+Compilation was started.
+%message% 0/9 [>---------------------------]   0% < 1 sec 113.0 MiBProxies code generation... 0/9 [>---------------------------]   0% < 1 sec 113.0 MiB
+Proxies code generation... 1/9 [===>------------------------]  11% 1 sec 117.0 MiB
+Repositories code generation... 1/9 [===>------------------------]  11% 1 sec 117.0 MiB
+Repositories code generation... 2/9 [======>---------------------]  22% 19 secs 242.0 MiB
+Service data attributes generation... 2/9 [======>---------------------]  22% 19 secs 242.0 MiB
+Service data attributes generation... 3/9 [=========>------------------]  33% 19 secs 242.0 MiB
+Application code generator... 3/9 [=========>------------------]  33% 19 secs 242.0 MiB
+Application code generator... 4/9 [============>---------------]  44% 33 secs 266.0 MiB
+Interceptors generation... 4/9 [============>---------------]  44% 33 secs 266.0 MiB
+Interceptors generation... 5/9 [===============>------------]  55% 1 min, 20 secs 306.0 MiB
+Area configuration aggregation... 5/9 [===============>------------]  55% 1 min, 20 secs 306.0 MiB
+Area configuration aggregation... 6/9 [==================>---------]  66% 1 min, 30 secs 418.0 MiB
+Interception cache generation... 6/9 [==================>---------]  66% 1 min, 30 secs 418.0 MiB
+Interception cache generation... 7/9 [=====================>------]  77% 1 min, 40 secs 416.0 MiB
+App action list generation... 7/9 [=====================>------]  77% 1 min, 40 secs 416.0 MiB
+Plugin list generation... 8/9 [========================>---]  88% 1 min, 40 secs 416.0 MiB
+Plugin list generation... 9/9 [============================] 100% 1 min, 46 secs 416.0 MiB
+Generated code and dependency injection configuration successfully. [] []
+[2025-12-27T10:32:58.438927+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento cache:flush 2>&1
+Flushed cache types:
+config
+layout
+block_html
+collections
+reflection
+db_ddl
+compiled_config
+eav
+customer_notification
+config_integration
+config_integration_api
+graphql_query_resolver_result
+full_page
+config_webservice
+translate [] []
+[2025-12-27T10:33:45.192924+00:00] main.INFO: /usr/local/bin/php -f /var/www/html/bin/magento setup:static-content:deploy -f en_US 2>&1
+
+Deploy using quick strategy
+frontend/Magento/blank/en_US            0/1931              >--------------------------- 0%     < 1 sec
+[1A[2Kfrontend/Magento/blank/en_US            54/1931             >--------------------------- 2%     1 sec
+[1A[2Kfrontend/Magento/blank/en_US            612/1931            ========>------------------- 31%    2 secs
+[1A[2Kfrontend/Magento/blank/en_US            1252/1931           ==================>--------- 64%    3 secs
+[1A[2Kfrontend/Magento/blank/en_US            1847/1931           ==========================>- 95%    4 secs
+[1A[2Kfrontend/Magento/blank/en_US            1849/1931           ==========================>- 95%    5 secs
+[1A[2Kfrontend/Magento/blank/en_US            1850/1931           ==========================>- 95%    10 secs
+[1A[2Kfrontend/Magento/blank/en_US            1852/1931           ==========================>- 95%    11 secs
+[1A[2Kfrontend/Magento/blank/en_US            1853/1931           ==========================>- 95%    12 secs
+[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         54/2508             >--------------------------- 2%     1 sec
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         1032/2508           ===========>---------------- 41%    2 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         1667/2508           ==================>--------- 66%    3 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2333/2508           ==========================>- 93%    5 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2334/2508           ==========================>- 93%    14 secs
+[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             24/1947             >--------------------------- 1%     1 sec
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             572/1947            ========>------------------- 29%    2 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1531/1947           ======================>----- 78%    3 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1848/1947           ==========================>- 94%    4 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1850/1947           ==========================>- 95%    11 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1852/1947           ==========================>- 95%    13 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1947/1947           ============================ 100%   13 secs
+[1A[2K[1A[2K[1A[2Kfrontend/Magento/blank/en_US            1931/1931           ============================ 100%   12 secs
+adminhtml/Magento/backend/en_US         2508/2508           ============================ 100%   14 secs
+frontend/Magento/luma/en_US             1947/1947           ============================ 100%   13 secs
+
+Execution time: 44.500084877014 [] []
+[2025-12-27T10:40:57.673816+00:00] main.ERROR: Command "app:config:show" is not defined.
+
+Did you mean one of these?
+    app:config:dump
+    app:config:import
+    app:config:status
+    config:show
+    deploy:mode:show
+    downloadable:domains:show
+    info:dependencies:show-framework
+    info:dependencies:show-modules
+    info:dependencies:show-modules-circular
+    module:config:status
+    setup:config:set
+    setup:store-config:set
+#0 /var/www/html/vendor/symfony/console/Application.php(266): Symfony\Component\Console\Application->find('app:config:show')
+#1 /var/www/html/vendor/magento/framework/Console/Cli.php(122): Symfony\Component\Console\Application->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#2 /var/www/html/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#3 /var/www/html/bin/magento(23): Symfony\Component\Console\Application->run()
+#4 {main} [] []
+[2025-12-27T10:57:13.394978+00:00] main.ERROR: Command "app:config:show" is not defined.
+
+Did you mean one of these?
+    app:config:dump
+    app:config:import
+    app:config:status
+    config:show
+    deploy:mode:show
+    downloadable:domains:show
+    info:dependencies:show-framework
+    info:dependencies:show-modules
+    info:dependencies:show-modules-circular
+    module:config:status
+    setup:config:set
+    setup:store-config:set
+#0 /var/www/html/vendor/symfony/console/Application.php(266): Symfony\Component\Console\Application->find('app:config:show')
+#1 /var/www/html/vendor/magento/framework/Console/Cli.php(122): Symfony\Component\Console\Application->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#2 /var/www/html/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#3 /var/www/html/bin/magento(23): Symfony\Component\Console\Application->run()
+#4 {main} [] []
+[2025-12-27T10:57:42.044574+00:00] main.ERROR: Command "app:show" is not defined.
+
+Did you mean one of these?
+    app:config:dump
+    app:config:import
+    app:config:status
+    config:show
+    indexer:show-dimensions-mode
+    indexer:show-mode
+#0 /var/www/html/vendor/symfony/console/Application.php(266): Symfony\Component\Console\Application->find('app:show')
+#1 /var/www/html/vendor/magento/framework/Console/Cli.php(122): Symfony\Component\Console\Application->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#2 /var/www/html/vendor/symfony/console/Application.php(175): Magento\Framework\Console\Cli->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#3 /var/www/html/bin/magento(23): Symfony\Component\Console\Application->run()
+#4 {main} [] []
+[2025-12-27T11:08:39.355024+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 100000; Allocated memory size: 50000000 bytes; InnoDB buffer pool size: 134217728 bytes. [] []
+[2025-12-27T11:08:39.536571+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 100000; Allocated memory size: 50000000 bytes; InnoDB buffer pool size: 134217728 bytes. [] []
+[2025-12-27T11:08:39.732000+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 100000; Allocated memory size: 50000000 bytes; InnoDB buffer pool size: 134217728 bytes. [] []
+[2025-12-27T11:08:44.356936+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 3334; Allocated memory size: 40008000 bytes; InnoDB buffer pool size: 134217728 bytes. [] []
+[2025-12-27T11:08:45.188918+00:00] main.CRITICAL: {"error":{"root_cause":[{"type":"index_create_block_exception","reason":"blocked by: [FORBIDDEN/10/cluster create-index blocked (api)];"}],"type":"index_create_block_exception","reason":"blocked by: [FORBIDDEN/10/cluster create-index blocked (api)];"},"status":403} [] []
+[2025-12-27T11:19:47.094918+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
