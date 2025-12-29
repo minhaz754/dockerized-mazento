@@ -1,0 +1,5 @@
+[safe]
+	directory = /home/adminminhaz/magento-docker
+[user]
+	email = minhazul@gmail.com
+	name = Minhazul Hoque
